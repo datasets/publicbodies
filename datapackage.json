@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/update_data.yml"},
   "profile": "tabular-data-package",
   "name": "public-bodies",
   "title": "Database of Public Bodies (Government Entities)",
