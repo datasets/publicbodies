@@ -21,4 +21,4 @@ jobs:
       - name: Validate data
         run: |
           pip install --quiet "frictionless>=5,<6"
-          frictionless validate data/datapackage.json
+          frictionless validate datapackage.json  # root descriptor: data/datapackage.json resolves paths as data/data/*
