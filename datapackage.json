@@ -113,117 +113,127 @@
             "resources": [
                 "it"
             ],
-            "specType": "vega-lite",
+            "specType": "plot",
             "spec": {
-                "width": "container",
-                "height": 320,
-                "data": {
-                    "values": [
-                        {
-                            "Country": "Italy",
-                            "bodies": 15621
-                        },
-                        {
-                            "Country": "United Kingdom",
-                            "bodies": 5362
-                        },
-                        {
-                            "Country": "Switzerland",
-                            "bodies": 2785
-                        },
-                        {
-                            "Country": "Nepal",
-                            "bodies": 1061
-                        },
-                        {
-                            "Country": "Germany",
-                            "bodies": 1003
-                        },
-                        {
-                            "Country": "Greece",
-                            "bodies": 950
-                        },
-                        {
-                            "Country": "Sweden",
-                            "bodies": 652
-                        },
-                        {
-                            "Country": "New Zealand",
-                            "bodies": 507
-                        },
-                        {
-                            "Country": "United States",
-                            "bodies": 458
-                        },
-                        {
-                            "Country": "Brazil",
-                            "bodies": 267
-                        },
-                        {
-                            "Country": "European Union",
-                            "bodies": 129
-                        }
-                    ]
+                "height": 340,
+                "marginLeft": 110,
+                "x": {
+                    "tickFormat": ",d",
+                    "label": "Public bodies listed",
+                    "grid": true
                 },
-                "layer": [
+                "y": {
+                    "label": null
+                },
+                "marks": [
                     {
-                        "mark": {
-                            "type": "bar",
-                            "color": "#111827"
-                        }
-                    },
-                    {
-                        "mark": {
-                            "type": "text",
-                            "align": "left",
-                            "dx": 4,
-                            "fontSize": 11,
-                            "color": "#555"
-                        },
-                        "encoding": {
-                            "text": {
-                                "field": "bodies",
-                                "type": "quantitative",
-                                "format": ","
+                        "type": "barX",
+                        "staticData": [
+                            {
+                                "country": "Italy",
+                                "bodies": 15621
+                            },
+                            {
+                                "country": "United Kingdom",
+                                "bodies": 5362
+                            },
+                            {
+                                "country": "Switzerland",
+                                "bodies": 2785
+                            },
+                            {
+                                "country": "Nepal",
+                                "bodies": 1061
+                            },
+                            {
+                                "country": "Germany",
+                                "bodies": 1003
+                            },
+                            {
+                                "country": "Greece",
+                                "bodies": 950
+                            },
+                            {
+                                "country": "Sweden",
+                                "bodies": 652
+                            },
+                            {
+                                "country": "New Zealand",
+                                "bodies": 507
+                            },
+                            {
+                                "country": "United States",
+                                "bodies": 458
+                            },
+                            {
+                                "country": "Brazil",
+                                "bodies": 267
+                            },
+                            {
+                                "country": "European Union",
+                                "bodies": 129
                             }
-                        }
+                        ],
+                        "x": "bodies",
+                        "y": "country",
+                        "fill": "#111827",
+                        "sort": "bodies"
+                    },
+                    {
+                        "type": "text",
+                        "staticData": [
+                            {
+                                "country": "Italy",
+                                "bodies": 15621
+                            },
+                            {
+                                "country": "United Kingdom",
+                                "bodies": 5362
+                            },
+                            {
+                                "country": "Switzerland",
+                                "bodies": 2785
+                            },
+                            {
+                                "country": "Nepal",
+                                "bodies": 1061
+                            },
+                            {
+                                "country": "Germany",
+                                "bodies": 1003
+                            },
+                            {
+                                "country": "Greece",
+                                "bodies": 950
+                            },
+                            {
+                                "country": "Sweden",
+                                "bodies": 652
+                            },
+                            {
+                                "country": "New Zealand",
+                                "bodies": 507
+                            },
+                            {
+                                "country": "United States",
+                                "bodies": 458
+                            },
+                            {
+                                "country": "Brazil",
+                                "bodies": 267
+                            },
+                            {
+                                "country": "European Union",
+                                "bodies": 129
+                            }
+                        ],
+                        "x": "bodies",
+                        "y": "country",
+                        "text": "bodies",
+                        "textAnchor": "start",
+                        "dx": 4
                     }
-                ],
-                "encoding": {
-                    "y": {
-                        "field": "Country",
-                        "type": "nominal",
-                        "sort": {
-                            "field": "bodies",
-                            "order": "descending"
-                        },
-                        "axis": {
-                            "title": null
-                        }
-                    },
-                    "x": {
-                        "field": "bodies",
-                        "type": "quantitative",
-                        "axis": {
-                            "title": "Public bodies listed",
-                            "format": ",d",
-                            "tickCount": 5
-                        }
-                    },
-                    "tooltip": [
-                        {
-                            "field": "Country",
-                            "type": "nominal",
-                            "title": "Country"
-                        },
-                        {
-                            "field": "bodies",
-                            "type": "quantitative",
-                            "format": ",",
-                            "title": "Public bodies"
-                        }
-                    ]
-                }
+                ]
             }
         }
     ]
