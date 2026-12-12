@@ -18,7 +18,7 @@
       "name": "br",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/ch.csv",
@@ -26,7 +26,7 @@
       "name": "ch",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/de.csv",
@@ -34,7 +34,7 @@
       "name": "de",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/eu.csv",
@@ -42,7 +42,7 @@
       "name": "eu",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/gb.csv",
@@ -50,7 +50,7 @@
       "name": "gb",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/gr.csv",
@@ -58,7 +58,7 @@
       "name": "gr",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/it.csv",
@@ -66,7 +66,7 @@
       "name": "it",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/np.csv",
@@ -74,7 +74,7 @@
       "name": "np",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/nz.csv",
@@ -82,7 +82,7 @@
       "name": "nz",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/se.csv",
@@ -90,7 +90,7 @@
       "name": "se",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     },
     {
       "path": "data/us.csv",
@@ -98,7 +98,7 @@
       "name": "us",
       "format": "csv",
       "mediatype": "text/csv",
-      "schema": "public-body-schema.json"
+      "schema": "data/public-body-schema.json"
     }
   ]
 }
