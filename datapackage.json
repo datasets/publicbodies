@@ -1,104 +1,230 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/update_data.yml"},
-  "profile": "tabular-data-package",
-  "name": "public-bodies",
-  "title": "Database of Public Bodies (Government Entities)",
-  "description": "A database of public bodies (or organizations) around the world, such as government departments, ministries etc.",
-  "licenses": [
-    {
-      "name": "ODC-PDDL-1.0",
-      "uri": "http://opendatacommons.org/licenses/pddl/1.0/",
-      "title": "Open Data Commons Public Domain Dedication and License v1.0"
-    }
-  ],
-  "resources": [
-    {
-      "path": "data/br.csv",
-      "profile": "tabular-data-resource",
-      "name": "br",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
+    "upkeep": {
+        "mode": "living",
+        "refresh": "weekly",
+        "workflow": ".github/workflows/update_data.yml"
     },
-    {
-      "path": "data/ch.csv",
-      "profile": "tabular-data-resource",
-      "name": "ch",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/de.csv",
-      "profile": "tabular-data-resource",
-      "name": "de",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/eu.csv",
-      "profile": "tabular-data-resource",
-      "name": "eu",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/gb.csv",
-      "profile": "tabular-data-resource",
-      "name": "gb",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/gr.csv",
-      "profile": "tabular-data-resource",
-      "name": "gr",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/it.csv",
-      "profile": "tabular-data-resource",
-      "name": "it",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/np.csv",
-      "profile": "tabular-data-resource",
-      "name": "np",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/nz.csv",
-      "profile": "tabular-data-resource",
-      "name": "nz",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/se.csv",
-      "profile": "tabular-data-resource",
-      "name": "se",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    },
-    {
-      "path": "data/us.csv",
-      "profile": "tabular-data-resource",
-      "name": "us",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": "data/public-body-schema.json"
-    }
-  ]
+    "profile": "tabular-data-package",
+    "name": "public-bodies",
+    "title": "Public bodies: government departments and agencies",
+    "description": "About 29,000 government departments, agencies and other public bodies in ten countries and the EU, more than half of them in Italy. Each body's name, parent body, website and contact details where known, gathered for publicbodies.org.",
+    "licenses": [
+        {
+            "name": "ODC-PDDL-1.0",
+            "uri": "http://opendatacommons.org/licenses/pddl/1.0/",
+            "title": "Open Data Commons Public Domain Dedication and License v1.0"
+        }
+    ],
+    "resources": [
+        {
+            "path": "data/br.csv",
+            "profile": "tabular-data-resource",
+            "name": "br",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/ch.csv",
+            "profile": "tabular-data-resource",
+            "name": "ch",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/de.csv",
+            "profile": "tabular-data-resource",
+            "name": "de",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/eu.csv",
+            "profile": "tabular-data-resource",
+            "name": "eu",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/gb.csv",
+            "profile": "tabular-data-resource",
+            "name": "gb",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/gr.csv",
+            "profile": "tabular-data-resource",
+            "name": "gr",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/it.csv",
+            "profile": "tabular-data-resource",
+            "name": "it",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/np.csv",
+            "profile": "tabular-data-resource",
+            "name": "np",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/nz.csv",
+            "profile": "tabular-data-resource",
+            "name": "nz",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/se.csv",
+            "profile": "tabular-data-resource",
+            "name": "se",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        },
+        {
+            "path": "data/us.csv",
+            "profile": "tabular-data-resource",
+            "name": "us",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "schema": "data/public-body-schema.json"
+        }
+    ],
+    "views": [
+        {
+            "name": "bodies-by-country",
+            "title": "More than half the public bodies listed are in Italy",
+            "description": "Number of public bodies in each country's file, as of December 2026.",
+            "resources": [
+                "it"
+            ],
+            "specType": "vega-lite",
+            "spec": {
+                "width": "container",
+                "height": 320,
+                "data": {
+                    "values": [
+                        {
+                            "Country": "Italy",
+                            "bodies": 15621
+                        },
+                        {
+                            "Country": "United Kingdom",
+                            "bodies": 5362
+                        },
+                        {
+                            "Country": "Switzerland",
+                            "bodies": 2785
+                        },
+                        {
+                            "Country": "Nepal",
+                            "bodies": 1061
+                        },
+                        {
+                            "Country": "Germany",
+                            "bodies": 1003
+                        },
+                        {
+                            "Country": "Greece",
+                            "bodies": 950
+                        },
+                        {
+                            "Country": "Sweden",
+                            "bodies": 652
+                        },
+                        {
+                            "Country": "New Zealand",
+                            "bodies": 507
+                        },
+                        {
+                            "Country": "United States",
+                            "bodies": 458
+                        },
+                        {
+                            "Country": "Brazil",
+                            "bodies": 267
+                        },
+                        {
+                            "Country": "European Union",
+                            "bodies": 129
+                        }
+                    ]
+                },
+                "layer": [
+                    {
+                        "mark": {
+                            "type": "bar",
+                            "color": "#111827"
+                        }
+                    },
+                    {
+                        "mark": {
+                            "type": "text",
+                            "align": "left",
+                            "dx": 4,
+                            "fontSize": 11,
+                            "color": "#555"
+                        },
+                        "encoding": {
+                            "text": {
+                                "field": "bodies",
+                                "type": "quantitative",
+                                "format": ","
+                            }
+                        }
+                    }
+                ],
+                "encoding": {
+                    "y": {
+                        "field": "Country",
+                        "type": "nominal",
+                        "sort": {
+                            "field": "bodies",
+                            "order": "descending"
+                        },
+                        "axis": {
+                            "title": null
+                        }
+                    },
+                    "x": {
+                        "field": "bodies",
+                        "type": "quantitative",
+                        "axis": {
+                            "title": "Public bodies listed",
+                            "format": ",d",
+                            "tickCount": 5
+                        }
+                    },
+                    "tooltip": [
+                        {
+                            "field": "Country",
+                            "type": "nominal",
+                            "title": "Country"
+                        },
+                        {
+                            "field": "bodies",
+                            "type": "quantitative",
+                            "format": ",",
+                            "title": "Public bodies"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
 }
