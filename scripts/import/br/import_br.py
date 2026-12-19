@@ -346,4 +346,10 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    import_br_data(URL, args.output)
+    try:
+        import_br_data(URL, args.output)
+    except (requests.ConnectionError, requests.Timeout) as error:
+        # dados.gov.br drops connections from GitHub's runners. Keep the
+        # committed br.csv and exit cleanly, so the matrix's other sources
+        # are not cancelled; the Commons watch flags br.csv if it goes stale.
+        print(f"Could not reach the Brazilian source, keeping {args.output}: {error}")
