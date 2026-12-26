@@ -15,6 +15,24 @@
             "title": "Open Data Commons Public Domain Dedication and License v1.0"
         }
     ],
+    "sources": [
+        {
+            "title": "Opendata IPA (Italy), amministrazioni",
+            "path": "https://indicepa.gov.it/ipa-dati/dataset/amministrazioni"
+        },
+        {
+            "title": "Opendata IPA (Italy), enti",
+            "path": "https://indicepa.gov.it/ipa-dati/dataset/enti"
+        },
+        {
+            "title": "AskTheEU.org (European Union bodies)",
+            "path": "https://www.asktheeu.org/"
+        },
+        {
+            "title": "USAGov, A-Z index of U.S. government departments and agencies",
+            "path": "https://www.usa.gov/agency-index"
+        }
+    ],
     "resources": [
         {
             "path": "data/br.csv",
