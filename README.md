@@ -11,7 +11,10 @@ Examples are:
 * State-run Health organizations
 * Police and fire departments
 
-Visit the site: https://publicbodies.org/
+## How current each list is
+
+- **Italy and Brazil** are refreshed every week from the official registers. Italy's list leaves out state schools (about 8,000 in the register).
+- **The other nine lists are old copies.** Germany, Greece, New Zealand, Switzerland, the United Kingdom, the United States and the European Union were gathered in 2013, Sweden in 2016 and Nepal in 2017, with only small corrections since. They include bodies that have closed: the UK list still has about 150 Primary Care Trusts, which were abolished in 2013, and the Department for International Development, which closed in 2020. Check the official source before relying on them.
 
 ## Data
 
@@ -58,8 +61,8 @@ The list of outstanding issues is at: https://github.com/okfn/publicbodies/issue
 
 ## For developers of data collector bots
 
-Data is kept automatically up-to-date by bots that collect and update
-data once a week. The scripts are kept on the
+The lists for Italy and Brazil are kept up to date by bots that collect and update
+data once a week. The other lists have no bot. The scripts are kept on the
 [scripts/import](scripts/import) directory, followed by the international
 place code (e.g. `br` for Brazil, `it` for Italy).
 
@@ -116,7 +119,7 @@ Data sources:
     / [enti](https://indicepa.gov.it/ipa-dati/dataset/enti))
 * Germany
   * FragDenStaat.de – (private GoogleDoc)
-  * Bund.de – https://www.bund.de/Content/DE/Behoerden/Suche/Formular.html
+  * Bund.de (the search page used is no longer online)
 * United Kingdom
   * WhatDoTheyKnow.com – https://www.whatdotheyknow.com/body/all-authorities.csv
 * United States of America

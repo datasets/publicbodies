@@ -7,11 +7,11 @@
     "profile": "tabular-data-package",
     "name": "public-bodies",
     "title": "Public bodies: government departments and agencies",
-    "description": "About 29,000 government departments, agencies and other public bodies in ten countries and the EU, more than half of them in Italy. Each body's name, parent body, website and contact details where known, gathered for publicbodies.org.",
+    "description": "About 29,000 government departments, agencies and other public bodies in ten countries and the EU, more than half of them in Italy. Only the lists for Italy and Brazil are kept up to date; the other nine were gathered between 2013 and 2017 and include bodies that no longer exist. Each body's name, parent body, website and contact details where known.",
     "licenses": [
         {
             "name": "ODC-PDDL-1.0",
-            "uri": "http://opendatacommons.org/licenses/pddl/1.0/",
+            "path": "https://opendatacommons.org/licenses/pddl/1-0/",
             "title": "Open Data Commons Public Domain Dedication and License v1.0"
         }
     ],
@@ -109,7 +109,7 @@
         {
             "name": "bodies-by-country",
             "title": "More than half the public bodies listed are in Italy",
-            "description": "Number of public bodies in each country's file, as of December 2026.",
+            "description": "Number of public bodies in each country's file, December 2026; Italy and Brazil rounded. Italy's state schools are left out. Only the Italian and Brazilian lists are kept up to date; the others date from 2013 to 2017.",
             "resources": [
                 "it"
             ],
@@ -131,7 +131,7 @@
                         "staticData": [
                             {
                                 "country": "Italy",
-                                "bodies": 15621
+                                "bodies": 15600
                             },
                             {
                                 "country": "United Kingdom",
@@ -167,7 +167,7 @@
                             },
                             {
                                 "country": "Brazil",
-                                "bodies": 267
+                                "bodies": 270
                             },
                             {
                                 "country": "European Union",
@@ -184,7 +184,7 @@
                         "staticData": [
                             {
                                 "country": "Italy",
-                                "bodies": 15621
+                                "bodies": 15600
                             },
                             {
                                 "country": "United Kingdom",
@@ -220,7 +220,7 @@
                             },
                             {
                                 "country": "Brazil",
-                                "bodies": 267
+                                "bodies": 270
                             },
                             {
                                 "country": "European Union",

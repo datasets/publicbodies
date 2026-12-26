@@ -6,7 +6,7 @@
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
-      "uri": "http://opendatacommons.org/licenses/pddl/1.0/",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
