@@ -5,7 +5,7 @@
         "workflow": ".github/workflows/update_data.yml"
     },
     "profile": "tabular-data-package",
-    "name": "public-bodies",
+    "name": "publicbodies",
     "title": "Public bodies: government departments and agencies",
     "description": "About 29,000 government departments, agencies and other public bodies in ten countries and the EU, more than half of them in Italy. Only the lists for Italy and Brazil are kept up to date; the other nine were gathered between 2013 and 2017 and include bodies that no longer exist. Each body's name, parent body, website and contact details where known.",
     "licenses": [

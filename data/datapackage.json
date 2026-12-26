@@ -1,6 +1,6 @@
 {
   "profile": "tabular-data-package",
-  "name": "public-bodies",
+  "name": "publicbodies",
   "title": "Database of Public Bodies (Government Entities)",
   "description": "A database of public bodies (or organizations) around the world, such as government departments, ministries etc.",
   "licenses": [
