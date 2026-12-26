@@ -34,29 +34,6 @@ Packages, visit https://specs.frictionlessdata.io/.
 If you can, [developing a bot](#for-developers-of-data-collector-bots)
 to automatically and periodically collect the data is even better.
 
-## For developers of the website
-
-The website is a Jekyll site. To get it running locally:
-
-1. Install [Docker](https://docs.docker.com/get-docker/).
-
-2. Get the code
-
-    ```bash
-    git clone https://github.com/okfn/publicbodies
-    cd publicbodies
-    ```
-
-3. Run Jekyll
-
-    ```bash
-    cd website
-    export JEKYLL_VERSION=4.2.0
-    docker run --rm --volume="$PWD:/srv/jekyll" -it jekyll/minimal:$JEKYLL_VERSION jekyll build --baseurl $PWD/_site/ --watch
-    ```
-
-    The built website will appear on the `website/_site` folder.
-
 The list of outstanding issues is at: https://github.com/okfn/publicbodies/issues
 
 ## For developers of data collector bots
@@ -110,7 +87,7 @@ Details of the automated data extraction to build the original database.
 Data sources:
 
 * Brazil
-  * Brazilian Government's SIORG – https://dados.gov.br/dataset/siorg
+  * Brazilian Government's SIORG – https://dados.gov.br/dados/conjuntos-dados/siorg
 * European Union
   * [AskTheEU.org](https://www.asktheeu.org/)
 * Italy

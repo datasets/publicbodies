@@ -17,6 +17,10 @@
     ],
     "sources": [
         {
+            "title": "SIORG, the Brazilian government's register of public bodies",
+            "path": "https://dados.gov.br/dados/conjuntos-dados/siorg"
+        },
+        {
             "title": "Opendata IPA (Italy), amministrazioni",
             "path": "https://indicepa.gov.it/ipa-dati/dataset/amministrazioni"
         },
