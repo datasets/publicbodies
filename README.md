@@ -27,7 +27,7 @@ Please just add a CSV file and submit a pull request or
 [open an issue](https://github.com/okfn/publicbodies/issues).
 
 The set of fields required in the CSV file can be seen in the field list on:
-[public-body-schema.json](public-body-schema.json). You can also check out 
+[public-body-schema.json](data/public-body-schema.json). You can also check out 
 the existing data in `data/` for hints. To learn more about Data
 Packages, visit https://specs.frictionlessdata.io/.
 
